@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Krish — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="portfolio">
+
+  <!-- ── Header ── -->
+  <div class="header">
+    <div class="hdr-top">
+      <div class="avatar">K</div>
+      <div>
+        <div class="hdr-name">Krish Ukande</div>
+        <div class="hdr-sub">B.Tech Information Technology &middot; IIST Indore &middot; 2023-2027</div>
+      </div>
+    </div>
+    <div class="social-row">
+      <!-- ⚠️ Apna actual GitHub username daalo -->
+      <a class="social-btn" href="https://github.com/krish6587" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        GitHub
+      </a>
+      <!-- ⚠️ Apna actual LinkedIn profile URL daalo -->
+      <a class="social-btn" href="https://www.linkedin.com/in/krish-ukande-h6587" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+      <!-- ⚠️ Apni actual email daalo -->
+      <a class="social-btn" href="mailto:krishukande9@gmail.com">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email
+      </a>
+    </div>
+  </div>
+
+  <!-- ── Navigation ── -->
+  <nav>
+    <button class="nb active" onclick="show('about', this)">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      About me
+    </button>
+    <button class="nb" onclick="show('skills', this)">
+      <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      Skills
+    </button>
+    <button class="nb" onclick="show('projects', this)">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      Projects
+    </button>
+    <button class="nb" onclick="show('education', this)">
+      <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      Education
+    </button>
+    <button class="nb" onclick="show('certs', this)">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+      Certificates
+    </button>
+    <button class="nb" onclick="show('docs', this)">
+      <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      Resume
+    </button>
+  </nav>
+
+  <!-- ── About Me ── -->
+  <div id="about" class="sec on">
+    <div class="card">
+      <p class="about-text">
+        Hello, I am <span class="hl">Krish Ukande</span>, a B.Tech Information Technology student at IIST Indore.
+        I am currently learning <span class="hl">Java</span> and <span class="hl">.NET</span>,
+        while building projects to strengthen my development skills.<br><br>
+        I have a strong interest in software development and web technologies. I enjoy creating practical
+        projects, learning new technologies, and improving my problem-solving abilities. My goal is to build
+        a successful career in software development and continuously grow my technical expertise.<br><br>
+        I am always looking for opportunities to learn, collaborate, and gain real-world experience through
+        projects and hands-on practice.
+      </p>
+    </div>
+  </div>
+
+  <!-- ── Skills ── -->
+  <div id="skills" class="sec">
+    <p class="sec-title">Technical skills</p>
+    <div class="sg">
+      <div class="sc">
+        <div class="slabel">Languages</div>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Java</span>
+        </div>
+      </div>
+      <div class="sc">
+        <div class="slabel">Frontend</div>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">React.js</span>
+        </div>
+      </div>
+      <div class="sc">
+        <div class="slabel">Database</div>
+        <div class="tags">
+          <span class="tag">MySQL</span>
+        </div>
+      </div>
+      <div class="sc">
+        <div class="slabel">Tools</div>
+        <div class="tags">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">VS Code</span>
+        </div>
+      </div>
+      <div class="sc" style="grid-column: 1 / -1;">
+        <div class="slabel">Currently learning</div>
+        <div class="tags">
+          <span class="tag tag-learn">.NET</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Projects ── -->
+  <div id="projects" class="sec">
+    <p class="sec-title">Projects</p>
+
+    <!-- Project 01 -->
+    <div class="card">
+      <div class="pnum">Project 01</div>
+      <div class="pname">Data Analyzer Web Application</div>
+      <div class="pdesc">
+        Web app that allows users to upload CSV and Excel files, perform data analysis, view summary
+        statistics, and visualize data through interactive charts. Implemented user authentication using
+        Flask and MySQL, along with search, filtering, and data management features.
+      </div>
+      <div class="tags" style="margin-top: 10px;">
+        <span class="tag">Flask</span>
+        <span class="tag">Python</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">CSV/Excel</span>
+        <span class="tag">Charts</span>
+      </div>
+      <div class="plinks">
+        
+        <!-- ⚠️ Live demo URL daalo, nahi hai to is <a> tag ko hata do -->
+        <a class="plink" href="#" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Live demo
+        </a>
+      </div>
+    </div>
+
+    <!--
+      NAYI PROJECT ADD KARNE KE LIYE:
+      Upar wale <div class="card"> block ko copy karo
+      aur yahan paste karke details badlo
+    -->
+  </div>
+
+  <!-- ── Education ── -->
+  <div id="education" class="sec">
+    <p class="sec-title">Education</p>
+    <div class="card">
+      <div class="edu-row">
+        <div class="edu-badge">B.Tech</div>
+        <div>
+          <div class="edu-name">B.Tech Information Technology</div>
+          <div class="edu-sub">IIST Indore</div>
+          <div class="edu-yr">2023-2027</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Certificates ── -->
+  <div id="certs" class="sec">
+    <p class="sec-title">Certificates</p>
+    <div class="cert-grid" id="cert-list">
+
+      <!-- Certificate 1 (already added) -->
+      <div class="cert-card">
+        <div class="cert-top">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div>
+            <div class="cert-name">Deloitte Data Analytics Job Simulation</div>
+            <div class="cert-issuer">Deloitte</div>
+          </div>
+        </div>
+        <div class="cert-date">2024</div>
+        <!-- ⚠️ Apna actual certificate file name daalo -->
+        <a class="cert-btn" href="deloitte-certificate.pdf" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          View certificate
+        </a>
+      </div>
+
+      <!--
+        NAYI CERTIFICATE ADD KARNE KE LIYE:
+        Browser mein "Add certificate" button click karo
+        Ya upar wala cert-card copy karke paste karo
+      -->
+    </div>
+
+    <button class="add-cert-btn" onclick="openModal()">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="5" x2="12" y2="19"/>
+        <line x1="5" y1="12" x2="19" y2="12"/>
+      </svg>
+      Add certificate
+    </button>
+  </div>
+
+  <!-- ── Resume ── -->
+  <div id="docs" class="sec">
+    <p class="sec-title">Resume</p>
+    <div class="card">
+      <!-- ⚠️ Apna actual resume file name daalo -->
+      <a class="doc-card" href="resume.pdf" target="_blank">
+        <div class="doc-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <div>
+          <div class="doc-name">Resume</div>
+          <div class="doc-sub">resume.pdf &middot; Click to open</div>
+        </div>
+        <div class="doc-arr">
+          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </div>
+      </a>
+    </div>
+  </div>
+
+</div><!-- /portfolio -->
+
+<!-- ── Add Certificate Modal ── -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-title">Add certificate</div>
+    <div class="field">
+      <label>Certificate name *</label>
+      <input id="cn" placeholder="e.g. AWS Cloud Practitioner" />
+    </div>
+    <div class="field">
+      <label>Issuing organisation</label>
+      <input id="ci" placeholder="e.g. Amazon Web Services" />
+    </div>
+    <div class="field">
+      <label>Year</label>
+      <input id="cy" placeholder="e.g. 2024" />
+    </div>
+    <div class="field">
+      <label>PDF file name (same folder mein hona chahiye)</label>
+      <input id="cf" placeholder="e.g. aws-cert.pdf" />
+    </div>
+    <div class="modal-btns">
+      <button class="btn-cancel" onclick="closeModal()">Cancel</button>
+      <button class="btn-save" onclick="addCert()">Add certificate</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
